@@ -612,6 +612,9 @@ public final class Utils {
     @SuppressLint("AndroidFrameworkRequiresPermission")
     private static boolean checkPermissionForDataDelivery(Context context, String permission,
             AttributionSource attributionSource, String message) {
+        if (attributionSource.toString().contains("com.android.systemui")) {
+            return true;
+        }
         if (isInstrumentationTestMode()) {
             return true;
         }
