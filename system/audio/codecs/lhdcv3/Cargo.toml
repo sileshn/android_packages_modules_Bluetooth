@@ -17,4 +17,3 @@ opt-level = 0
 [profile.release]
 overflow-checks = false
 opt-level = 3
-

@@ -155,4 +155,3 @@ mod tests {
         assert_eq!(w.finish(), vec![0xde, 0xad, 0xbe, 0xef]);
     }
 }
-
